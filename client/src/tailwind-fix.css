@@ -1,0 +1,8 @@
+/* Tailwind-only layer file.
+   Tailwind v4 note:
+   - Prefer utilities import instead of @tailwind base/components directives.
+*/
+
+@tailwind utilities;
+
+
